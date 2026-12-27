@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>House Price Prediction</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main class="card">
+    <h1 id="center">House Price Prediction</h1>
+    <p>Enter the house details to get an estimated price.</p>
+
+    <form id="house-form">
+      <label>Area (1650 to 16200)
+        <input type="number" name="area" min="1650" max="16200" value="5000" required>
+      </label>
+      <label>Bedrooms (1 to 6)
+        <input type="number" name="bedrooms" min="1" max="6" value="3" required>
+      </label>
+      <label>Bathrooms (1 to 4)
+        <input type="number" name="bathrooms" min="1" max="4" value="2" required>
+      </label>
+      <label>Stories (1 to 4)
+        <input type="number" name="stories" min="1" max="4" value="2" required>
+      </label>
+      <label>Parking spaces (0 to 3)
+        <input type="number" name="parking" min="0" max="3" value="1" required>
+      </label>
+      <label>Main road
+        <select name="mainroad">
+          <option value="yes">Yes</option>
+          <option value="no">No</option>
+        </select>
+      </label>
+      <label>Guest room
+        <select name="guestroom">
+          <option value="yes">Yes</option>
+          <option value="no">No</option>
+        </select>
+      </label>
+      <label>Basement
+        <select name="basement">
+          <option value="yes">Yes</option>
+          <option value="no">No</option>
+        </select>
+      </label>
+      <label>Hot water heating
+        <select name="hotwaterheating">
+          <option value="yes">Yes</option>
+          <option value="no">No</option>
+        </select>
+      </label>
+      <label>Air conditioning
+        <select name="airconditioning">
+          <option value="yes">Yes</option>
+          <option value="no">No</option>
+        </select>
+      </label>
+      <label>Preferred area
+        <select name="prefarea">
+          <option value="yes">Yes</option>
+          <option value="no">No</option>
+        </select>
+      </label>
+      <label>Furnishing
+        <select name="furnishingstatus">
+          <option value="furnished">Furnished</option>
+          <option value="semi-furnished">Semi-furnished</option>
+          <option value="unfurnished">Unfurnished</option>
+        </select>
+      </label>
+      <button type="submit">Predict Price</button>
+    </form>
+
+    <div id="result">
+    </div>
+  </main>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
